@@ -1,5 +1,8 @@
 # String of Pearls — Mu Tig Phreng Ba
 
+> [!IMPORTANT]
+> **This work now lives in Kanava.** Active English editing and review happen only in the [Kanava project “The String of Precious Pearls”](https://translate.padma.io/?project=project_5c00daa9e2a94d5c9b0228872c20fcd2&edition=edition_b7fd35f312fe45c28bda3e86b67fc084&view=editor) (project `project_5c00daa9e2a94d5c9b0228872c20fcd2`, edition `edition_b7fd35f312fe45c28bda3e86b67fc084`). It was imported on 5 October 2026 from commit [`8d5b83a9`](https://github.com/Lotus-King-Translation/Mu-Tig-Phreng-Ba/tree/8d5b83a90b69309f4e4a635febc1d7583d6e274b) of this repository (import receipt `completed_82baba683afbe6509af5c43714e129f1b40b6ab47a14d99cc6e5ffe1578d4015`). This repository stays as the research archive and pre-migration history; please don't edit the English here.
+
 Tibetan edition, English translation and source research for the Dzogchen tantra **མུ་ཏིག་ཕྲེང་བ་ (mu tig phreng ba)**, also called *Pearl Necklace* or *Garland of Pearls*, one of the Seventeen Tantras.
 
 ## Current scope
